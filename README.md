@@ -1,16 +1,24 @@
-# React + Vite
+# Tecnibruma — E-Commerce & Solicitud de Presupuestos (React + Spring Boot)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación full-stack desarrollada para **Tecnibruma Soluciones Informáticas**, orientada a la exhibición de soluciones de domótica y seguridad electrónica, y a la generación de órdenes / solicitudes de presupuesto (`PRESUPUESTO_SOLICITADO`).
 
-Currently, two official plugins are available:
+## Stack tecnológico
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Frontend:** React (Vite), JavaScript, CSS
+- **Backend:** Java 17, Spring Boot, Spring Data JPA
+- **Base de datos:** H2 en memoria (`testdb`) inicializada con `data.sql`
+- **Build & control de versiones:** Maven, Git / GitHub
 
-## React Compiler
+## Arquitectura general
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Backend (`backend/`):** expone endpoints REST (`/api/productos` y `/api/ordenes/checkout`), modelando las entidades `Producto`, `Orden` y `DetalleOrden`.
+- **Frontend (`src/`):** consume el catálogo dinámico con tarjetas interactivas, gestiona el estado del carrito, calcula totales estimados y envía la solicitud de presupuesto con confirmación inmediata en pantalla.
 
-## Expanding the ESLint configuration
+## Cómo ejecutar el proyecto en local
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+> **Nota:** El frontend desplegado en Vercel requiere tener levantado el backend local en `http://localhost:8080` para cargar el catálogo y registrar órdenes.
+
+### 1. Levantar el backend (Spring Boot)
+```bash
+cd backend
+mvn spring-boot:run
