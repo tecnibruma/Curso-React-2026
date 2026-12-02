@@ -1,5 +1,5 @@
-INSERT INTO producto (nombre, precio, stock, detalle, imagen) VALUES ('Kit Inteligente', 430000, 15, 'Conjunto inicial de domotica.', 'imagenDomoticaGeneral.jpeg');
-INSERT INTO producto (nombre, precio, stock, detalle, imagen) VALUES ('Camara de Seguridad IP', 60000, 12, 'Camara inteligente con vision nocturna.', 'camaraEzviz.jpg');
-INSERT INTO producto (nombre, precio, stock, detalle, imagen) VALUES ('Automatizacion de edificios', 3000000, 12, 'Domotizacion completa de hogares.', 'automatizacionEdificios.jpg');
-INSERT INTO producto (nombre, precio, stock, detalle, imagen) VALUES ('Instalacion de Camaras', 80000, 15, 'Instalacion basica.', 'instalacionCamara.jpg');
-INSERT INTO producto (nombre, precio, stock, detalle, imagen) VALUES ('Reparacion de Computadores', 60000, 12, 'Software o Hardware.', 'reparacionComputadores.jpg');
+INSERT INTO producto (nombre, precio, stock, detalle, imagen, tipo) VALUES ('Kit Inteligente', 430000, 15, 'Conjunto inicial de domotica.', 'imagenDomoticaGeneral.jpeg', 'PRODUCTO');
+INSERT INTO producto (nombre, precio, stock, detalle, imagen, tipo) VALUES ('Camara de Seguridad IP', 60000, 12, 'Camara inteligente con vision nocturna.', 'camaraEzviz.jpg', 'PRODUCTO');
+INSERT INTO producto (nombre, precio, stock, detalle, imagen, tipo) VALUES ('Automatizacion de edificios', 3000000, 12, 'Domotizacion completa de hogares.', 'automatizacionEdificios.jpg', 'SERVICIO');
+INSERT INTO producto (nombre, precio, stock, detalle, imagen, tipo) VALUES ('Instalacion de Camaras', 80000, 15, 'Instalacion basica.', 'instalacionCamara.jpg', 'SERVICIO');
+INSERT INTO producto (nombre, precio, stock, detalle, imagen, tipo) VALUES ('Reparacion de Computadores', 60000, 12, 'Software o Hardware.', 'reparacionComputadores.jpg', 'SERVICIO');

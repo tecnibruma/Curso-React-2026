@@ -25,5 +25,6 @@ public class Producto {
     private Integer stock;
     
     private String detalle; // <--- Agregado
-    private String imagen;  // <--- Agregado
+    private String imagen;
+    private String tipo;  // <--- Servicio o Producto
 }
